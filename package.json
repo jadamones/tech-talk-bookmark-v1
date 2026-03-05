@@ -1,0 +1,9 @@
+{
+  "name": "bookmark-manager",
+  "version": "1.0.0",
+  "description": "Matrix-themed bookmark manager",
+  "scripts": {
+    "start": "npx live-server src --port=3000",
+    "test": "echo \"Tests not yet configured\" && exit 0"
+  }
+}

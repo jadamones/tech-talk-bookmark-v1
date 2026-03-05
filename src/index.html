@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>// BOOKMARK_MANAGER v1.0</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="matrix">
+  <!-- CRT scanline overlay (purely decorative) -->
+  <div class="matrix__scanlines" aria-hidden="true"></div>
+
+  <header class="header">
+    <h1 class="header__title">
+      <span class="header__prompt">&gt;_</span> BOOKMARK_MANAGER
+    </h1>
+    <p class="header__subtitle">// organize. tag. retrieve.</p>
+  </header>
+
+  <main class="main">
+    <!-- Add Bookmark Form -->
+    <section class="add-form" aria-label="Add bookmark">
+      <h2 class="add-form__heading">[ NEW ENTRY ]</h2>
+      <form class="add-form__form" id="bookmark-form">
+        <div class="add-form__field">
+          <label class="add-form__label" for="bookmark-url">URL://</label>
+          <input class="add-form__input" type="url" id="bookmark-url"
+                 placeholder="https://..." required>
+        </div>
+        <div class="add-form__field">
+          <label class="add-form__label" for="bookmark-title">TITLE:</label>
+          <input class="add-form__input" type="text" id="bookmark-title"
+                 placeholder="Site name..." required>
+        </div>
+        <div class="add-form__field">
+          <label class="add-form__label" for="bookmark-tags">TAGS:</label>
+          <input class="add-form__input" type="text" id="bookmark-tags"
+                 placeholder="comma, separated, tags">
+        </div>
+        <button class="add-form__submit" type="submit">[ SAVE ]</button>
+      </form>
+    </section>
+
+    <!-- Search / Filter -->
+    <section class="search" aria-label="Search bookmarks">
+      <div class="search__field">
+        <label class="search__label" for="search-input">SEARCH://</label>
+        <input class="search__input" type="text" id="search-input"
+               placeholder="filter by title or tag...">
+      </div>
+    </section>
+
+    <!-- Bookmark List -->
+    <section class="bookmark-list" aria-label="Bookmarks">
+      <h2 class="bookmark-list__heading">
+        [ ENTRIES: <span id="bookmark-count">0</span> ]
+      </h2>
+      <div class="bookmark-list__items" id="bookmark-container">
+        <!-- Bookmark cards rendered here by JS -->
+      </div>
+      <p class="bookmark-list__empty" id="empty-message">
+        No bookmarks found. Add your first entry above.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__text">SYSTEM READY // localStorage persistence active</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
